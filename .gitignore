@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# PyTorch 模型文件（GitHub 不上传大文件）
+*.pth
+*.pt
+
+# 数据和输出
+data/
+logs/
+kaggle_output/
+results_vis/
+
+# 运行结果文件
+evaluate.md
+
+# Kaggle CLI 元数据
+dataset-metadata.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
